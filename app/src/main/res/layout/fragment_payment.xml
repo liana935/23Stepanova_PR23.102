@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Payment method"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A2E"
+        android:layout_marginBottom="24dp" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/radioWallet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pay with wallet"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"
+            android:background="#F5F5F5" />
+
+        <RadioButton
+            android:id="@+id/radioCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Credit / Debit card"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"
+            android:background="#F5F5F5" />
+
+    </RadioGroup>
+
+    <!-- Карты для примера -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="**** **** 3323"
+        android:padding="12dp"
+        android:layout_marginStart="32dp"
+        android:background="#F5F5F5"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="**** **** 1547"
+        android:padding="12dp"
+        android:layout_marginStart="32dp"
+        android:background="#F5F5F5" />
+
+</LinearLayout>
